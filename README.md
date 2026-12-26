@@ -6,7 +6,7 @@
 
 ### [SpaceHub](https://github.com/101lLEOl101/SpaceHub) · управление коворкингами
 
-Разработал API на Django REST Framework, личный кабинет на React и Telegram-бота. В [разделе пропусков](https://github.com/101lLEOl101/SpaceHub/blob/main/frontend/src/pages/Dashboard/PassWallet.tsx) резидент видит остаток часов и узнаёт, на каком входе нужен QR-код, а на каком — карта RFID.
+Разработал API на Django REST Framework, личный кабинет на React и Telegram-бота. В разделе пропусков резидент видит остаток часов и узнаёт, на каком входе нужен QR-код, а на каком — карта RFID.
 
 ### [StudyBot](https://github.com/101lLEOl101/StudyBot) · тесты в Telegram
 
@@ -14,7 +14,7 @@
 
 ### [GoodChat](https://github.com/101lLEOl101/Goodchat) · социальная сеть
 
-Работал в команде из пяти человек. На Vue 3 и Vuex реализовал ленту публикаций, комментарии, личные и [групповые чаты](https://github.com/101lLEOl101/Goodchat/blob/SPA/frontend/src/components/multichat/MultiChatSettingsForm.vue). Дорабатывал API на Django.
+Работал в команде из пяти человек. На Vue 3 и Vuex реализовал ленту публикаций, комментарии, личные и групповые чаты. Дорабатывал API на Django.
 
 ## Инструменты и навыки
 
