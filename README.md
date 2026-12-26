@@ -1,23 +1,28 @@
 ![Leo](leo.svg)
 
-Разрабатываю веб-приложения и Telegram-ботов. Пишу API и фоновые задачи на Python, проектирую базы данных в PostgreSQL и собираю интерфейсы на React и TypeScript.
+Я фулстек-разработчик. Создаю интерфейсы на React и Vue, пишу API на Python и Node.js, разрабатываю Telegram-ботов.
 
-## [SpaceHub](https://github.com/101lLEOl101/SpaceHub) · управление коворкингами
+На стажировке во фронтенд-команде перевёл управление состоянием с Redux на Redux Toolkit и перенёс компоненты на новую дизайн-систему. Работал с BFF на Express, писал модульные, сквозные и скриншотные тесты.
 
-В SpaceHub один абонемент может действовать в нескольких филиалах. На входе резидент показывает QR-код или прикладывает карту RFID. Время каждого визита списывается с общего баланса. Остаток часов виден в личном кабинете и в Telegram-боте.
+## Проекты
 
-Для администраторов я сделал сверку пропусков. Если QR-код отключили на входе, а в SpaceHub он всё ещё активен, администратор видит расхождение и выбирает, какую запись обновить.
+### [SpaceHub](https://github.com/101lLEOl101/SpaceHub) · управление коворкингами
 
-[Как работает сверка](https://github.com/101lLEOl101/SpaceHub#зачем-сверять-пропуска) · [Запуск демо](https://github.com/101lLEOl101/SpaceHub#запуск-демо) · [Кабинет резидента](https://github.com/101lLEOl101/SpaceHub#личный-кабинет)
+Разработал API на Django REST Framework, личный кабинет на React и Telegram-бота. В [разделе пропусков](https://github.com/101lLEOl101/SpaceHub/blob/main/frontend/src/pages/Dashboard/PassWallet.tsx) резидент видит остаток часов и узнаёт, на каком входе нужен QR-код, а на каком — карта RFID.
 
-## Стек
+### [StudyBot](https://github.com/101lLEOl101/StudyBot) · тесты в Telegram
 
-- **Бэкенд** — Python, Django, Django REST Framework, PostgreSQL
-- **Фоновые задачи и боты** — Celery, Redis, aiogram
-- **Фронтенд** — TypeScript, React, Vite
-- **Запуск и тестирование** — Docker Compose, unittest, Vitest, GitHub Actions
+Сделал [конструктор тестов](https://github.com/101lLEOl101/StudyBot/blob/main/Web/src/components/CreateTestComponent.tsx) на React и TypeScript. Преподаватель добавляет вопросы, отмечает правильные ответы и задаёт сроки. Студенты проходят тест в Telegram через бота на aiogram.
 
-## Ранние работы
+### [GoodChat](https://github.com/101lLEOl101/Goodchat) · социальная сеть
 
-- [StudyBot](https://github.com/101lLEOl101/StudyBot) — преподаватель создаёт тесты в веб-панели, студенты проходят их в Telegram.
-- [GoodChat](https://github.com/101lLEOl101/Goodchat) — социальная сеть с лентой постов, личными и групповыми чатами на Vue и Django.
+Руководил командой из пяти человек и отвечал за фронтенд на Vue 3 и Vuex. Реализовал ленту публикаций, комментарии, личные и [групповые чаты](https://github.com/101lLEOl101/Goodchat/blob/SPA/frontend/src/components/multichat/MultiChatSettingsForm.vue). Дорабатывал API на Django и развернул приложение на VPS.
+
+## Инструменты и навыки
+
+- **Фронтенд** — TypeScript, JavaScript, React, Redux Toolkit, Vue 3, Vuex, Vite
+- **Бэкенд** — Python, Django REST Framework, Node.js, Express, aiogram
+- **Данные и фоновые задачи** — PostgreSQL, Redis, Celery
+- **Тестирование** — Vitest, Playwright, Storybook, unittest
+- **Развёртывание** — Docker Compose, nginx, GitHub Actions
+- **Алгоритмы и структуры данных** — C++ (STL), TypeScript
