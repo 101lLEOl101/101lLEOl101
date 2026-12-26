@@ -10,7 +10,7 @@
 
 ### [StudyBot](https://github.com/101lLEOl101/StudyBot) · тесты в Telegram
 
-Сделал [конструктор тестов](https://github.com/101lLEOl101/StudyBot/blob/main/Web/src/components/CreateTestComponent.tsx) на React и TypeScript. Преподаватель добавляет вопросы, отмечает правильные ответы и задаёт сроки. Студенты проходят тест в Telegram через бота на aiogram.
+Сделал конструктор тестов на React и TypeScript. Преподаватель добавляет вопросы, отмечает правильные ответы и задаёт сроки. Студенты проходят тест в Telegram через бота на aiogram.
 
 ### [GoodChat](https://github.com/101lLEOl101/Goodchat) · социальная сеть
 
