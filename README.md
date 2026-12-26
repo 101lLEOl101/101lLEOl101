@@ -16,7 +16,7 @@
 
 ### [GoodChat](https://github.com/101lLEOl101/Goodchat) · социальная сеть
 
-Работал в команде из пяти человек. На Vue 3 и Vuex реализовал ленту публикаций, комментарии, личные и [групповые чаты](https://github.com/101lLEOl101/Goodchat/blob/SPA/frontend/src/components/multichat/MultiChatSettingsForm.vue). Дорабатывал API на Django и развернул приложение на VPS.
+Работал в команде из пяти человек. На Vue 3 и Vuex реализовал ленту публикаций, комментарии, личные и [групповые чаты](https://github.com/101lLEOl101/Goodchat/blob/SPA/frontend/src/components/multichat/MultiChatSettingsForm.vue). Дорабатывал API на Django.
 
 ## Инструменты и навыки
 
