@@ -2,8 +2,6 @@
 
 Я фулстек-разработчик. Создаю интерфейсы на React и Vue, пишу API на Python и Node.js, разрабатываю Telegram-ботов.
 
-На стажировке во фронтенд-команде перевёл управление состоянием с Redux на Redux Toolkit и перенёс компоненты на новую дизайн-систему. Работал с BFF на Express, писал модульные, сквозные и скриншотные тесты.
-
 ## Проекты
 
 ### [SpaceHub](https://github.com/101lLEOl101/SpaceHub) · управление коворкингами
@@ -25,4 +23,4 @@
 - **Данные и фоновые задачи** — PostgreSQL, Redis, Celery
 - **Тестирование** — Vitest, Playwright, Storybook, unittest
 - **Развёртывание** — Docker Compose, nginx, GitHub Actions
-- **Алгоритмы и структуры данных** — C++ (STL), TypeScript
+- **Алгоритмы и структуры данных** — C++, TypeScript
