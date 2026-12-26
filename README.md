@@ -4,23 +4,25 @@
 
 ## Проекты
 
-### [SpaceHub](https://github.com/101lLEOl101/SpaceHub) · управление коворкингами
+[![SpaceHub](art/spacehub.svg)](https://github.com/101lLEOl101/SpaceHub)
 
-Разработал API на Django REST Framework, личный кабинет на React и Telegram-бота. В разделе пропусков резидент видит остаток часов и узнаёт, на каком входе нужен QR-код, а на каком — карта RFID.
+**Управление коворкингами.** Разработал API на Django REST Framework, личный кабинет на React и Telegram-бота. В разделе пропусков резидент видит остаток часов и узнаёт, на каком входе нужен QR-код, а на каком — карта RFID.
 
-### [StudyBot](https://github.com/101lLEOl101/StudyBot) · тесты в Telegram
+[![StudyBot](art/studybot.svg)](https://github.com/101lLEOl101/StudyBot)
 
-Сделал конструктор тестов на React и TypeScript. Преподаватель добавляет вопросы, отмечает правильные ответы и задаёт сроки. Студенты проходят тест в Telegram через бота на aiogram.
+**Тесты в Telegram.** Сделал конструктор тестов на React и TypeScript. Преподаватель добавляет вопросы, отмечает правильные ответы и задаёт сроки. Студенты проходят тест в Telegram через бота на aiogram.
 
-### [GoodChat](https://github.com/101lLEOl101/Goodchat) · социальная сеть
+[![GoodChat](art/goodchat.svg)](https://github.com/101lLEOl101/Goodchat)
 
-Работал в команде из пяти человек. На Vue 3 и Vuex реализовал ленту публикаций, комментарии, личные и групповые чаты. Дорабатывал API на Django.
+**Социальная сеть.** Работал в команде из пяти человек. На Vue 3 и Vuex реализовал ленту публикаций, комментарии, личные и групповые чаты. Дорабатывал API на Django.
 
 ## Инструменты и навыки
 
-- **Фронтенд** — TypeScript, JavaScript, React, Redux Toolkit, Vue 3, Vuex, Vite
-- **Бэкенд** — Python, Django REST Framework, Node.js, Express, aiogram
-- **Данные и фоновые задачи** — PostgreSQL, Redis, Celery
-- **Тестирование** — Vitest, Playwright, Storybook, unittest
-- **Развёртывание** — Docker Compose, nginx, GitHub Actions
-- **Алгоритмы и структуры данных** — C++, TypeScript
+<img src="art/skill-ui.svg" width="24" height="24" align="center" alt=""> &nbsp;**Фронтенд** — TypeScript, JavaScript, React, Redux Toolkit, Vue 3, Vuex, Vite<br>
+<img src="art/skill-api.svg" width="24" height="24" align="center" alt=""> &nbsp;**Бэкенд** — Python, Django REST Framework, Node.js, Express, aiogram<br>
+<img src="art/skill-data.svg" width="24" height="24" align="center" alt=""> &nbsp;**Данные и фоновые задачи** — PostgreSQL, Redis, Celery<br>
+<img src="art/skill-tests.svg" width="24" height="24" align="center" alt=""> &nbsp;**Тестирование** — Vitest, Playwright, Storybook, unittest<br>
+<img src="art/skill-deploy.svg" width="24" height="24" align="center" alt=""> &nbsp;**Развёртывание** — Docker Compose, nginx, GitHub Actions<br>
+<img src="art/skill-graph.svg" width="24" height="24" align="center" alt=""> &nbsp;**Алгоритмы и структуры данных** — C++, TypeScript
+
+![](art/city.svg)
